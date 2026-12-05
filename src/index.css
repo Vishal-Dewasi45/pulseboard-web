@@ -36,3 +36,5 @@
            text-sm font-medium text-slate-700 transition hover:bg-slate-50 disabled:opacity-50;
   }
 }
+
+html { scroll-behavior: smooth; }

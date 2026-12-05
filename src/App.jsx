@@ -12,6 +12,7 @@ import CalendarPage from "./pages/CalendarPage.jsx";
 import ActivityPage from "./pages/ActivityPage.jsx";
 import MembersPage from "./pages/MembersPage.jsx";
 import ForgotPassword from "./pages/ForgotPassword.jsx";
+import Home from "./pages/Home.jsx";
 
 const Placeholder = ({ title }) => (
   <div className="card p-8">
@@ -23,11 +24,12 @@ const Placeholder = ({ title }) => (
 export default function App() {
   return (
     <Routes>
+      <Route path="/" element={<Home />} />
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route element={<ProtectedRoute />}>
-        <Route path="/" element={<WorkspaceGate />} />
+        <Route path="/app" element={<WorkspaceGate />} />
         <Route element={<Applayout />}>
           <Route path="/invitations" element={<Invitations />} />
           <Route path="/w/:workspaceId">
